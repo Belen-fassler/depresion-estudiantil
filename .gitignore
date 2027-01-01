@@ -1,0 +1,8 @@
+# Datos descargados (no subir el dataset)
+*.csv
+
+# Entorno y cachés
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
